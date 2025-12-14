@@ -1,0 +1,30 @@
+{
+  "name": "metal-price-instagram-poster",
+  "version": "1.0.0",
+  "description": "Firebase Cloud Function to fetch metal prices and post to Instagram",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cloudinary": "^1.41.0",
+    "dotenv": "^17.2.3",
+    "firebase-admin": "^12.0.0",
+    "firebase-functions": "^5.0.0",
+    "form-data": "^4.0.0",
+    "googleapis": "^128.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.15.0",
+    "eslint-config-google": "^0.14.0"
+  },
+  "private": true
+}

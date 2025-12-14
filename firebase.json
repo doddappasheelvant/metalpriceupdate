@@ -1,0 +1,69 @@
+{
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.backup",
+        "*.bak",
+        "*.old",
+        "test-*.js",
+        "*-test.js",
+        "get-*.js",
+        "upload-*.js",
+        "reupload-*.js"
+      ],
+      "predeploy": []
+    }
+  ],
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/",
+        "function": "viewLatestPrices"
+      },
+      {
+        "source": "/PriceUpdate",
+        "function": "viewLatestPrices"
+      },
+      {
+        "source": "/priceupdate",
+        "function": "viewLatestPrices"
+      },
+      {
+        "source": "/price-update",
+        "function": "viewLatestPrices"
+      },
+      {
+        "source": "/prices",
+        "function": "viewLatestPrices"
+      },
+      {
+        "source": "/gold",
+        "function": "viewLatestPrices"
+      },
+      {
+        "source": "/history",
+        "function": "getMetalPriceHistory"
+      }
+    ]
+  }
+}
+

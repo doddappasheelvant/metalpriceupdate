@@ -1,0 +1,19 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Metal prices images
+    match /metal-prices/{allPaths=**} {
+      // Allow public reads
+      allow read: if true;
+      
+      // Only allow writes from Cloud Functions (authenticated services)
+      allow write: if false;
+    }
+    
+    // Default: deny all other access
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
+
